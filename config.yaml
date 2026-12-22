@@ -1,8 +1,8 @@
 # Copy to config.yaml and adapt. Secrets (bot token, chat id) come from the environment, never from here.
 
 telegram:
-  token_env:9156868766:AAGoe1rWt9YOaKPdNIOG1zffh3GMM1jqv88
-  chat_id_env:613783367
+  token_env: TELEGRAM_BOT_TOKEN
+  chat_id_env: TELEGRAM_CHAT_ID
 
 defaults:
   # Province names are normalised (accents stripped, lower-case). Islands are excluded by default.
